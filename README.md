@@ -1,5 +1,11 @@
 # Power-Electronics
 
+---
+
+> Historical README content is retained above. The following section is the current repository guide, added without removing existing material.
+
+## Current repository guide (2026-12-02)
+
 ## Overview
 
 This repository stores reference material for Power Electronics practical work. The current files are graph sheets and course documents rather than a reproducible simulation project.
