@@ -1,18 +1,20 @@
-# Power Electronics laboratory references
+# Power-Electronics
 
-This repository organises reference material for Power Electronics practical work. The current files are primarily graph sheets and course documents.
+## Overview
+
+This repository stores reference material for Power Electronics practical work. The current files are graph sheets and course documents rather than a reproducible simulation project.
 
 ## Repository contents
 
 - `Power Electonics/Graphs/` — graph sheets for experiments 1–8, the EEA 0702 Power Electronics lab manual, a list of experiments and a left-side values reference.
-- `README.md` — this repository guide.
+- `README.md` — this guide.
 
 The folder spelling `Power Electonics` is retained to match the existing path.
 
 ## Using the material
 
-1. Open the relevant graph sheet or PDF in the `Power Electonics/Graphs/` folder.
+1. Open the relevant graph sheet or PDF in `Power Electonics/Graphs/`.
 2. Match the graph to the experiment number in the lab list/manual.
 3. Check axes, units, scales and labels against the current lab instructions before using a graph in a report.
 
-These files are reference documents. This repository does not currently claim a reproducible simulator workflow or independently verified numerical results.
+These files are reference documents. No reproducible simulator workflow or independently verified numerical result is claimed by this README.
